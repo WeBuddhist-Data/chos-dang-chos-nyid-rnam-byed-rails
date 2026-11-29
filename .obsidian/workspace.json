@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
+                "file": "0-INBOX/temp/toc-candidates-rnam-bshad-rgyan.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།"
+              "title": "toc-candidates-rnam-bshad-rgyan"
             }
           }
         ]
@@ -239,10 +239,10 @@
   "active": "c0428ae3524b4a36",
   "lastOpenFiles": [
     "0-INBOX/temp/toc-tree-yeshe-nangwa.md",
+    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
     "0-INBOX/temp/toc-tree-rnam-bshad-rgyan.md",
     "0-INBOX/temp/toc-tree-qc-yeshe-nangwa.md",
     "0-INBOX/temp/toc-tree-qc-source-yeshe-nangwa.md",
-    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/རྣམ་བཤད་རྒྱན། TOC Tree.md",
     "0-INBOX/temp/TOC-rnam-bshad-rgyan/finalize.py",
     "0-INBOX/temp/TOC-rnam-bshad-rgyan/check_order.py",
