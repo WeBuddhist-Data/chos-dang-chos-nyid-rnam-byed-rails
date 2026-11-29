@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད།/ལྷའི་རྔ་བོ་ཆེ།-transcluded-དོན་མཚམས།.md",
+                "file": "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ལྷའི་རྔ་བོ་ཆེ།-transcluded-དོན་མཚམས།"
+              "title": "ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།"
             }
           }
         ]
@@ -239,19 +239,22 @@
   },
   "active": "91233bde3367ee81",
   "lastOpenFiles": [
-    "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད།/ལྷའི་རྔ་བོ་ཆེ།-transcluded-དོན་མཚམས།.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད།/དོན་མཚམས།-review-notes.md",
+    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
+    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པ་",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/ལྷའི་རྔ་བོ་ཆེ།-transcluded.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/ལྷའི་རྔ་བོ་ཆེ།-transcluded-དོན་མཚམས།.md",
+    "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/དོན་མཚམས།-review-notes.md",
     "0-INBOX/temp/TX-lha-rnga/check2.py",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད།/རྩ་བ། ལྷའི་རྔ་བོ་ཆེའི་དོན་མཚམས།.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/རྩ་བ། ལྷའི་རྔ་བོ་ཆེའི་དོན་མཚམས།.md",
     "0-INBOX/temp/TX-lha-rnga/check.py",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད།/ལྷའི་རྔ་བོ་ཆེ།-review-notes.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད།/ལྷའི་རྔ་བོ་ཆེ།-transcluded.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/ལྷའི་རྔ་བོ་ཆེ།-review-notes.md",
     "0-INBOX/temp/TX-lha-rnga/sedDaporT",
     "0-INBOX/temp/TX-lha-rnga/build.py",
     "0-INBOX/temp/TX-lha-rnga",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད།/ལྷའི་རྔ་བོ་ཆེ། TOC Tree.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/ལྷའི་རྔ་བོ་ཆེ། TOC Tree.md",
     "0-INBOX/temp/TOC-lha-rnga-bo-che/sedH8KOQu",
     "0-INBOX/temp/TOC-lha-rnga-bo-che/finalize.py",
     "0-INBOX/temp/TOC-lha-rnga-bo-che/check_order.py",
@@ -259,16 +262,13 @@
     "0-INBOX/temp/toc-tree-qc-lha-rnga-bo-che.md",
     "0-INBOX/temp/toc-tree-lha-rnga-bo-che.md",
     "0-INBOX/temp/TOC-lha-rnga-bo-che/build_tree.py",
-    "0-INBOX/temp/TOC-lha-rnga-bo-che/scan.py",
     "0-INBOX/temp/toc-enumerations-lha-rnga-bo-che.md",
     "0-INBOX/temp/toc-candidates-lha-rnga-bo-che.md",
     "0-INBOX/temp/TOC-lha-rnga-bo-che/candidates/chunk_000.md",
     "0-INBOX/temp/TOC-lha-rnga-bo-che/enumerations/chunk_000.md",
     "0-INBOX/temp/TOC-lha-rnga-bo-che/candidates/chunk_001.md",
     "0-INBOX/temp/TOC-lha-rnga-bo-che/enumerations/chunk_001.md",
-    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།.md",
-    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་བཤད་ལྷའི་རྔ་བོ་ཆེ། གཏུབ་ཟིན།.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་འགྲེལ་པ་དབྱིག་གཉེན། གཏུབ་ཟིན།.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་བཤད་པའི་རྒྱན། གཏུབ་ཟིན།.md",
