@@ -233,8 +233,19 @@
       }
     ]
   },
-  "active": "0fd812cdb3acd71e",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པ་/ཡེ་ཤེས་སྣང་བ། དོན་མཚམས།-review-notes.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པ་/ཡེ་ཤེས་སྣང་བ།-transcluded-དོན་མཚམས།.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པ་/རྩ་བ། ཡེ་ཤེས་སྣང་བའི་དོན་མཚམས།.md",
+    "0-INBOX/temp/TOC-yeshe-nangwa/units.json",
+    "0-INBOX/temp/TOC-yeshe-nangwa/w-place/units.py",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པ་/ཡེ་ཤེས་སྣང་བ།-review-notes.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པ་/ཡེ་ཤེས་སྣང་བ།-transcluded.md",
+    "0-INBOX/temp/TOC-yeshe-nangwa/placements.json",
+    "0-INBOX/temp/TOC-yeshe-nangwa/w-place/make.py",
+    "0-INBOX/temp/TOC-yeshe-nangwa/w-place/show.py",
+    "0-INBOX/temp/TOC-yeshe-nangwa/w-place",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པ་/ཡེ་ཤེས་སྣང་བ། TOC Tree.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།.md",
     "0-INBOX/temp/TOC-yeshe-nangwa/show.py",
@@ -247,14 +258,8 @@
     "0-INBOX/temp/TOC-yeshe-nangwa/check_order.py",
     "0-INBOX/temp/toc-tree-qc-source-yeshe-nangwa.md",
     "0-INBOX/temp/toc-tree-qc-yeshe-nangwa.md",
-    "0-INBOX/temp/TOC-yeshe-nangwa/w-tree/build.py",
-    "0-INBOX/temp/TOC-yeshe-nangwa/w-tree/ctx.py",
-    "0-INBOX/temp/TOC-yeshe-nangwa/w-tree/ords.py",
-    "0-INBOX/temp/TOC-yeshe-nangwa/w-tree",
     "0-INBOX/temp/toc-enumerations-yeshe-nangwa.md",
     "0-INBOX/temp/toc-candidates-yeshe-nangwa.md",
-    "0-INBOX/temp/TOC-yeshe-nangwa/w-a000/check.py",
-    "0-INBOX/temp/TOC-yeshe-nangwa/w-a000",
     "0-INBOX/temp/TOC-yeshe-nangwa/candidates/chunk_000.md",
     "0-INBOX/temp/TOC-yeshe-nangwa/candidates/chunk_002.md",
     "0-INBOX/temp/TOC-yeshe-nangwa/candidates/chunk_001.md",
@@ -265,10 +270,6 @@
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/ལྷའི་རྔ་བོ་ཆེ།-transcluded.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/ལྷའི་རྔ་བོ་ཆེ།-transcluded-དོན་མཚམས།.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/དོན་མཚམས།-review-notes.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/རྩ་བ། ལྷའི་རྔ་བོ་ཆེའི་དོན་མཚམས།.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/ལྷའི་རྔ་བོ་ཆེ།-review-notes.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/ལྷའི་རྔ་བོ་ཆེ། TOC Tree.md"
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།/ལྷའི་རྔ་བོ་ཆེ།-transcluded-དོན་མཚམས།.md"
   ]
 }

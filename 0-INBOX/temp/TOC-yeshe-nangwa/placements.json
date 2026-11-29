@@ -1,0 +1,529 @@
+[
+ {
+  "blocks": [
+   "0-1"
+  ],
+  "line": 35,
+  "phrase": "དང་པོ། རྒྱ་གར་སྐད་དུ",
+  "toc": "1",
+  "note": "Line opens with the four-part division; the title explanation starts at this phrase."
+ },
+ {
+  "blocks": [
+   "0-2"
+  ],
+  "line": 37,
+  "phrase": null,
+  "toc": "2",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-1"
+  ],
+  "line": 39,
+  "phrase": null,
+  "toc": "3.1",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-2"
+  ],
+  "line": 41,
+  "phrase": null,
+  "toc": "3.2.1.1",
+  "note": "Line starts with the overview of the treatise body, then explains 1-2."
+ },
+ {
+  "blocks": [
+   "1-3"
+  ],
+  "line": 43,
+  "phrase": null,
+  "toc": "3.2.1.1",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-4",
+   "1-5"
+  ],
+  "line": 45,
+  "phrase": null,
+  "toc": "3.2.1.2.1",
+  "note": "1-5d (opening of the dharmata definition) is explained at line 47."
+ },
+ {
+  "blocks": [
+   "1-6"
+  ],
+  "line": 47,
+  "phrase": null,
+  "toc": "3.2.1.2.2",
+  "note": "1-6d is explained under 3.2.1.3 later in line 47."
+ },
+ {
+  "blocks": [
+   "1-7"
+  ],
+  "line": 47,
+  "phrase": "གསུམ་པ་དོན་ལ་མེད་བཞིན་དུ",
+  "toc": "3.2.1.3",
+  "note": "Line a is here, b-c in line 49; 1-7d is explained from the second unit of line 49 with 1-8."
+ },
+ {
+  "blocks": [
+   "1-8"
+  ],
+  "line": 49,
+  "phrase": "ཇི་སྐད་བཤད་པ་དེ་ལྟ་བུ་ཡིན་པ་དེའི་ཕྱིར",
+  "toc": "3.2.1.3",
+  "note": "Also covers 1-7d; 1-8a-c run through line 51; 1-8d is explained at line 53."
+ },
+ {
+  "blocks": [
+   "1-9"
+  ],
+  "line": 53,
+  "phrase": null,
+  "toc": "3.2.1.4",
+  "note": "1-9d is explained at line 55."
+ },
+ {
+  "blocks": [
+   "1-10",
+   "1-11"
+  ],
+  "line": 55,
+  "phrase": null,
+  "toc": "3.2.2.1.1",
+  "note": "UNCERTAIN 1-11: even split. a-b are explained only in the six-item list here; c-d at line 57. Also covers 1-9d."
+ },
+ {
+  "blocks": [
+   "1-12"
+  ],
+  "line": 59,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.1.1",
+  "note": "1-12a (and 1-11c-d) is explained at line 57."
+ },
+ {
+  "blocks": [
+   "1-13"
+  ],
+  "line": 61,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.1.1",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-14",
+   "1-15"
+  ],
+  "line": 63,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.1.2.1",
+  "note": "1-15 even split: c-d are explained at line 69."
+ },
+ {
+  "blocks": [
+   "1-16"
+  ],
+  "line": 69,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.1.2.2",
+  "note": "Also covers 1-15c-d; 1-16d is explained at line 71."
+ },
+ {
+  "blocks": [
+   "1-17"
+  ],
+  "line": 73,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.2.1.1",
+  "note": "UNCERTAIN: b-d are explained here; 1-17a (and 1-16d) at line 71, where the sa bcad and the argument open."
+ },
+ {
+  "blocks": [
+   "1-18",
+   "1-19"
+  ],
+  "line": 77,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.2.1.2",
+  "note": "1-19 even split: c-d are explained at line 79."
+ },
+ {
+  "blocks": [
+   "1-20"
+  ],
+  "line": 79,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.2.1.2",
+  "note": "Also covers 1-19c-d; 1-20d is explained at line 90."
+ },
+ {
+  "blocks": [
+   "1-21",
+   "1-22"
+  ],
+  "line": 94,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.2.2",
+  "note": "1-21a (with 1-20d) is explained at line 90, where this sa bcad opens; 1-22d is explained at line 96."
+ },
+ {
+  "blocks": [
+   "1-23"
+  ],
+  "line": 96,
+  "phrase": null,
+  "toc": "3.2.2.2.1",
+  "note": "Also covers 1-22d; 1-24a is also here."
+ },
+ {
+  "blocks": [
+   "1-24"
+  ],
+  "line": 98,
+  "phrase": null,
+  "toc": "3.2.2.2.2.1",
+  "note": "1-24a is explained at line 96; b-d here (covers 3.2.2.2.2.1 and 3.2.2.2.2.2)."
+ },
+ {
+  "blocks": [
+   "1-25"
+  ],
+  "line": 100,
+  "phrase": null,
+  "toc": "3.2.2.2.2.3",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-26"
+  ],
+  "line": 102,
+  "phrase": null,
+  "toc": "3.2.2.2.2.4",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-27"
+  ],
+  "line": 104,
+  "phrase": null,
+  "toc": "3.2.2.2.2.5",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-28"
+  ],
+  "line": 106,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.1",
+  "note": "Also covers 1-29a and part of b."
+ },
+ {
+  "blocks": [
+   "1-29"
+  ],
+  "line": 108,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.1",
+  "note": "UNCERTAIN: 1-29a and part of b are explained at line 106; the rest here."
+ },
+ {
+  "blocks": [
+   "1-30"
+  ],
+  "line": 110,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.1",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-31"
+  ],
+  "line": 112,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.1",
+  "note": "1-32a is also explained here."
+ },
+ {
+  "blocks": [
+   "1-32",
+   "1-33"
+  ],
+  "line": 114,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.2",
+  "note": "1-32a is explained at line 112; 1-34a is here."
+ },
+ {
+  "blocks": [
+   "1-34",
+   "1-35"
+  ],
+  "line": 120,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.3",
+  "note": "1-34a is explained at line 114; 1-35d at line 122."
+ },
+ {
+  "blocks": [
+   "1-36",
+   "1-37"
+  ],
+  "line": 122,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.4",
+  "note": "Also covers 1-35d. 1-37 even split: c-d are explained at line 124."
+ },
+ {
+  "blocks": [
+   "1-38"
+  ],
+  "line": 124,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.5",
+  "note": "Also covers 1-37c-d; 1-38d is explained at line 126."
+ },
+ {
+  "blocks": [
+   "1-39",
+   "1-40"
+  ],
+  "line": 128,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.1.1",
+  "note": "UNCERTAIN 1-39: line a and part of b (with 1-38d) are explained at line 126, where the sa bcad opens; the rest here. 1-40 even split: c-d are explained at line 130."
+ },
+ {
+  "blocks": [
+   "1-41"
+  ],
+  "line": 130,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.1",
+  "note": "Also covers 1-40c-d; 1-41d is explained at line 132."
+ },
+ {
+  "blocks": [
+   "1-42"
+  ],
+  "line": 132,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.2",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-43"
+  ],
+  "line": 132,
+  "phrase": "མཚན་མ་བཞི་སྤངས་པ་འདིས་ནི",
+  "toc": "3.2.2.2.2.6.2.2.6.2.2",
+  "note": "Elaborated further in line 134."
+ },
+ {
+  "blocks": [
+   "1-44",
+   "1-45"
+  ],
+  "line": 136,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.3",
+  "note": "1-45 even split: c-d are explained at line 138."
+ },
+ {
+  "blocks": [
+   "1-46"
+  ],
+  "line": 138,
+  "phrase": "དང་པོ་ཆོས་ཐམས་ཅད་ཀྱི་ཆོས་ཉིད",
+  "toc": "3.2.2.2.2.6.2.2.6.2.4.1",
+  "note": "1-46d is explained at line 140; text before this phrase explains 1-45c-d."
+ },
+ {
+  "blocks": [
+   "1-47"
+  ],
+  "line": 140,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.4.2",
+  "note": "Also covers 1-46d; 1-47d is explained at line 142."
+ },
+ {
+  "blocks": [
+   "1-48"
+  ],
+  "line": 142,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.4.2",
+  "note": "1-49a is also explained here."
+ },
+ {
+  "blocks": [
+   "1-49"
+  ],
+  "line": 148,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.4.3",
+  "note": "1-49a is explained at line 142; 1-50a is here."
+ },
+ {
+  "blocks": [
+   "1-50",
+   "1-51"
+  ],
+  "line": 150,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.5",
+  "note": "1-50a is explained at line 148. 1-51 even split: c-d are explained at line 152."
+ },
+ {
+  "blocks": [
+   "1-52"
+  ],
+  "line": 152,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.6.1",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-53",
+   "1-54"
+  ],
+  "line": 154,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.6.2.1",
+  "note": "1-54d is explained at line 158."
+ },
+ {
+  "blocks": [
+   "1-55"
+  ],
+  "line": 158,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.6.2.2",
+  "note": "Explanation continues through line 164."
+ },
+ {
+  "blocks": [
+   "1-56",
+   "1-57"
+  ],
+  "line": 166,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.6.2.3",
+  "note": "1-57 even split: c-d are explained at line 168."
+ },
+ {
+  "blocks": [
+   "1-58",
+   "1-59",
+   "1-60"
+  ],
+  "line": 168,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.6.2.4",
+  "note": "1-60d is explained at line 170."
+ },
+ {
+  "blocks": [
+   "1-61",
+   "1-62"
+  ],
+  "line": 170,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.7",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-63",
+   "1-64"
+  ],
+  "line": 172,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.7",
+  "note": "1-63a is explained at the end of line 170."
+ },
+ {
+  "blocks": [
+   "1-65",
+   "1-66",
+   "1-67"
+  ],
+  "line": 174,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.7",
+  "note": "1-67d is explained at line 176."
+ },
+ {
+  "blocks": [
+   "1-68",
+   "1-69",
+   "1-70",
+   "1-71"
+  ],
+  "line": 176,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.8",
+  "note": "One unit with one sa bcad; the four verses are glossed in sequence inside the paragraph."
+ },
+ {
+  "blocks": [
+   "1-72",
+   "1-73"
+  ],
+  "line": 178,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.9",
+  "note": "Detailed elaboration follows in lines 178-186; 1-74a belongs to it too."
+ },
+ {
+  "blocks": [
+   "1-74"
+  ],
+  "line": 188,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.10",
+  "note": "1-74a is explained in lines 178-186; 1-74d at line 190."
+ },
+ {
+  "blocks": [
+   "1-75"
+  ],
+  "line": 192,
+  "phrase": null,
+  "toc": "3.2.3",
+  "note": "UNCERTAIN: 1-75a (with 1-74d) is explained at line 190, where the sa bcad opens; b-c here."
+ },
+ {
+  "blocks": [
+   "2-1"
+  ],
+  "line": 194,
+  "phrase": null,
+  "toc": "4",
+  "note": "Root colophon: only quoted by the commentary, not explained. After the root exposition, before the commentator's closing material."
+ },
+ {
+  "blocks": [
+   "2-2"
+  ],
+  "line": 194,
+  "phrase": "འགྱུར་བྱང་ནི། ཁ་ཆེའི",
+  "toc": "4",
+  "note": "Translators' colophon: only quoted, not explained."
+ }
+]
