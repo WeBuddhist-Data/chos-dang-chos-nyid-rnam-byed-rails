@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/temp/toc-tree-rnam-bshad-rgyan.md",
+                "file": "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "toc-tree-rnam-bshad-rgyan"
+              "title": "ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།"
             }
           }
         ]
@@ -238,6 +238,10 @@
   },
   "active": "c0428ae3524b4a36",
   "lastOpenFiles": [
+    "0-INBOX/temp/toc-tree-yeshe-nangwa.md",
+    "0-INBOX/temp/toc-tree-rnam-bshad-rgyan.md",
+    "0-INBOX/temp/toc-tree-qc-yeshe-nangwa.md",
+    "0-INBOX/temp/toc-tree-qc-source-yeshe-nangwa.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/རྣམ་བཤད་རྒྱན། TOC Tree.md",
     "0-INBOX/temp/TOC-rnam-bshad-rgyan/finalize.py",
@@ -245,7 +249,6 @@
     "0-INBOX/temp/toc-tree-qc-source-rnam-bshad-rgyan.md",
     "0-INBOX/temp/TOC-rnam-bshad-rgyan/w-tree/order.py",
     "0-INBOX/temp/toc-tree-qc-rnam-bshad-rgyan.md",
-    "0-INBOX/temp/toc-tree-rnam-bshad-rgyan.md",
     "0-INBOX/temp/TOC-rnam-bshad-rgyan/w-tree/build.py",
     "0-INBOX/temp/TOC-rnam-bshad-rgyan/w-tree/outline.txt",
     "0-INBOX/temp/TOC-rnam-bshad-rgyan/w-tree/show.py",
@@ -270,9 +273,6 @@
     "0-INBOX/temp/TOC-rnam-bshad-rgyan/enumerations/chunk_002.md",
     "0-INBOX/temp/TOC-rnam-bshad-rgyan/enumerations/chunk_006.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
-    "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/ཡེ་ཤེས་སྣང་བ།-transcluded-དོན་མཚམས།.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/ཡེ་ཤེས་སྣང་བ།-review-notes.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/ཡེ་ཤེས་སྣང་བ། དོན་མཚམས།-review-notes.md"
+    "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md"
   ]
 }
