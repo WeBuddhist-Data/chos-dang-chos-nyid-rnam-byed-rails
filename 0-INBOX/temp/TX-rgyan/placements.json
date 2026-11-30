@@ -1,0 +1,738 @@
+[
+ {
+  "blocks": [
+   "0-1"
+  ],
+  "line": 34,
+  "phrase": null,
+  "toc": "1",
+  "evidence": "རྒྱ་གར་སྐད་དུ།",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "0-2"
+  ],
+  "line": 36,
+  "phrase": "ཕྱག་འཚལ་བ་ཡང༌།",
+  "toc": "1",
+  "evidence": "ཕྱག་འཚལ་བ་ཡང༌། འདིར་ལོ་པན་རྣམས",
+  "note": "Line 34 already quotes the homage together with the title; alternative is to share line 34 with 0-1."
+ },
+ {
+  "blocks": [
+   "1-1"
+  ],
+  "line": 38,
+  "phrase": "དང་པོ་ནི།",
+  "toc": "2.1",
+  "evidence": "གང་ཕྱིར་ཤེས་ནས་འགའ་ཞིག་སྤང་བྱ",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-2"
+  ],
+  "line": 70,
+  "phrase": null,
+  "toc": "2.2.1.1",
+  "evidence": "འདི་ཐམས་ཅད་ནི་རྣམ་པ་གཉིས",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-3"
+  ],
+  "line": 70,
+  "phrase": "དེ་ལྟར་སྤྱིར་བསྟན་པ་ལ།",
+  "toc": "2.2.1.2",
+  "evidence": "ཆོས་ཀྱིས་རབ་ཏུ་ཕྱེ་བ་ནི་འཁོར་བའོ",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-4"
+  ],
+  "line": 146,
+  "phrase": null,
+  "toc": "2.2.1.3.1",
+  "evidence": "གཉིས་དང་ཅི་ལྟར་མངོན་པར་བརྗོད་པར་སྣང་བ",
+  "note": "Line d (med snang phyir) is explained at line 148."
+ },
+ {
+  "blocks": [
+   "1-5"
+  ],
+  "line": 169,
+  "phrase": null,
+  "toc": "2.2.1.3.3",
+  "evidence": "ཐམས་ཅད་དུ་དོན་མེད་ཅིང་རྟོག་པ་ཙམ",
+  "note": "Straddles: line a at 148, b-c at 169, d introduces 185. Placed with b-c."
+ },
+ {
+  "blocks": [
+   "1-6"
+  ],
+  "line": 185,
+  "phrase": null,
+  "toc": "2.2.1.4",
+  "evidence": "གཟུང་བ་དང༌། འཛིན་པ་དང༌། བརྗོད་པར་བྱ་བ",
+  "note": "Line d belongs to line 212."
+ },
+ {
+  "blocks": [
+   "1-7"
+  ],
+  "line": 212,
+  "phrase": null,
+  "toc": "2.2.1.5",
+  "evidence": "མེད་པ་སྣང་བ་ནི་འཁྲུལ་པའི་ཕྱིར",
+  "note": "Lines a-c are the three sub-points (212, 228, 235); d opens the next unit (247)."
+ },
+ {
+  "blocks": [
+   "1-8"
+  ],
+  "line": 247,
+  "phrase": "དེ་ལྟར་འཁྲུལ་པའི་རྒྱུ་མཚན་ཤེས་ནས།",
+  "toc": "2.2.1.6",
+  "evidence": "གང་ཡང་རུང་བ་ཞིག་མེད་ན་ནི",
+  "note": "Line d explained at 258."
+ },
+ {
+  "blocks": [
+   "1-9"
+  ],
+  "line": 258,
+  "phrase": null,
+  "toc": "2.2.1.7",
+  "evidence": "གཉིས་པོ་དག་ནི་གཅིག་མ་ཡིན",
+  "note": "Line d belongs to line 305."
+ },
+ {
+  "blocks": [
+   "1-10"
+  ],
+  "line": 305,
+  "phrase": null,
+  "toc": "2.2.2.1.1",
+  "evidence": "རྣམ་པ་དྲུག་གིས་ཆོས་ལ་འཇུག་པ",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-11"
+  ],
+  "line": 307,
+  "phrase": null,
+  "toc": "2.2.2.1.2.1",
+  "evidence": "དེ་ལ་མཚན་ཉིད་དང༌། གྲུབ་པ་དང༌",
+  "note": "Even split: a-b are in the overview list at 305 (their detail comes only at 329-354, out of order); c-d explained at 307. Alternative 305."
+ },
+ {
+  "blocks": [
+   "1-12"
+  ],
+  "line": 309,
+  "phrase": null,
+  "toc": "2.2.2.1.2.2.1",
+  "evidence": "གང་ཞིག་གང་དུ་འཁོར་བ",
+  "note": "Line a belongs to 307."
+ },
+ {
+  "blocks": [
+   "1-13"
+  ],
+  "line": 321,
+  "phrase": null,
+  "toc": "2.2.2.1.2.2.2.1.1",
+  "evidence": "འཇིག་རྟེན་གྱི་ཁམས་ནི་ཐུན་མོང་པ་ལྟ་བུ",
+  "note": "Even split: a-b at 321, c-d at 323; placed at first."
+ },
+ {
+  "blocks": [
+   "1-14",
+   "1-15"
+  ],
+  "line": 323,
+  "phrase": null,
+  "toc": "2.2.2.1.2.2.2.1.2",
+  "evidence": "སྐྱེ་བ་དང༌། ཐ་སྙད་དང༌། ཕན་པ",
+  "note": "1-15 even split (a-b at 323, c-d at 325); placed at first."
+ },
+ {
+  "blocks": [
+   "1-16"
+  ],
+  "line": 325,
+  "phrase": null,
+  "toc": "2.2.2.1.2.2.2.2",
+  "evidence": "བཅིངས་པ་དང་གྲོལ་བ་ནི་ཐུན་མོང་མ་ཡིན",
+  "note": "Line d belongs to 329."
+ },
+ {
+  "blocks": [
+   "1-17"
+  ],
+  "line": 329,
+  "phrase": null,
+  "toc": "2.2.2.1.2.3",
+  "evidence": "རྣམ་པར་ཤེས་པ་ལས་ཕྱི་རོལ་གྱི་དོན་མེད",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-18",
+   "1-19"
+  ],
+  "line": 350,
+  "phrase": "ཐུན་མོང་བའི་གཟུང་བ་མེད་ནའང་",
+  "toc": "2.2.2.1.2.3",
+  "evidence": "ཐུན་མོང་མ་ཡིན་པའི་གཟུང་བའམ",
+  "note": "1-19 even split: a-b only at 350; c-d expanded at 352."
+ },
+ {
+  "blocks": [
+   "1-20"
+  ],
+  "line": 352,
+  "phrase": "འཇིག་རྟེན་པའི་མཉམ་པར་བཞག་པའི",
+  "toc": "2.2.2.1.2.3",
+  "evidence": "ཏིང་ངེ་འཛིན་གྱི་སྤྱོད་ཡུལ་དེའི་གཟུགས་བརྙན",
+  "note": "Mid-explanation position; line 350 already quotes a-c. Line d belongs to 354."
+ },
+ {
+  "blocks": [
+   "1-21"
+  ],
+  "line": 354,
+  "phrase": null,
+  "toc": "2.2.2.1.2.4",
+  "evidence": "འཛིན་པར་སྣང་བ་མེད་པར་གྲུབ",
+  "note": "Line d (thog med) is explained with 1-22a at 367."
+ },
+ {
+  "blocks": [
+   "1-22"
+  ],
+  "line": 374,
+  "phrase": "འདི་ལྟར་ཆོས་ལ་ཞུགས་ན",
+  "toc": "2.2.2.1.2.4",
+  "evidence": "གཉིས་ཡོངས་སུ་མ་གྲུབ་པར",
+  "note": "Straddles: a at 367, b-c at 374, d at 396."
+ },
+ {
+  "blocks": [
+   "1-23"
+  ],
+  "line": 396,
+  "phrase": null,
+  "toc": "2.2.2.2.1",
+  "evidence": "རྣམ་པ་དྲུག་གིས་ཆོས་ཉིད་ལ",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-24"
+  ],
+  "line": 396,
+  "phrase": "རྒྱས་པར་བཤད་པ་ལ་བདུན་སྟེ།",
+  "toc": "2.2.2.2.2.1",
+  "evidence": "མཚན་ཉིད་ནི་མདོའི་ཅི་ལྟ་བ་བཞིན",
+  "note": "Even split: a-b at 396, c-d (gnas) at 423. Alternative 423."
+ },
+ {
+  "blocks": [
+   "1-25"
+  ],
+  "line": 482,
+  "phrase": null,
+  "toc": "2.2.2.2.2.3",
+  "evidence": "འདིར་ངེས་པར་རྟོག་པའི་སྦྱོར་ལམ་ནི",
+  "note": "Root wording is quoted again at line 680 (mid-line); the first, detailed treatment at 482 is used."
+ },
+ {
+  "blocks": [
+   "1-26"
+  ],
+  "line": 524,
+  "phrase": null,
+  "toc": "2.2.2.2.2.4",
+  "evidence": "རེག་པ་ནི་ཡང་དག་པའི་ལྟ་བ་ཐོབ",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-27"
+  ],
+  "line": 603,
+  "phrase": null,
+  "toc": "2.2.2.2.2.5",
+  "evidence": "རྗེས་སུ་དྲན་པ་ནི་དེའི་དྲི་མ",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-28"
+  ],
+  "line": 781,
+  "phrase": null,
+  "toc": "2.2.2.2.2.6",
+  "evidence": "དེའི་བདག་ཉིད་དུ་ཉེ་བར་སོན་པ་ནི",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-29"
+  ],
+  "line": 802,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.1",
+  "evidence": "རྣམ་པ་བཅུས་གནས་ཡོངས་སུ་གྱུར་པ",
+  "note": "Line a is explained at the end of 781."
+ },
+ {
+  "blocks": [
+   "1-30"
+  ],
+  "line": 802,
+  "phrase": "དེ་ཡང་གནས་གང་དག་ཞེ་ན།",
+  "toc": "2.2.2.2.2.7.2",
+  "evidence": "དངོས་པོ་གང་གནས་གྱུར་པ་དང༌",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-31"
+  ],
+  "line": 804,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.1",
+  "evidence": "གློ་བུར་གྱི་དྲི་མ་དང༌",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-32"
+  ],
+  "line": 834,
+  "phrase": "གཉིས་པ་དངོས་པོ་གང་གནས་འགྱུར་བ་ནི།",
+  "toc": "2.2.2.2.2.7.3.2",
+  "evidence": "ཐུན་མོང་པ་སྣོད་ཀྱི་རྣམ་པར་རིག་པ",
+  "note": "Line a belongs to 804."
+ },
+ {
+  "blocks": [
+   "1-33"
+  ],
+  "line": 847,
+  "phrase": "མདོ་སྡེའི་ཆོས་ཀྱི་དབྱིངས་ནི།",
+  "toc": "2.2.2.2.2.7.3.2",
+  "evidence": "མདོ་སྡེའི་ཆོས་ཀྱི་དབྱིངས་ནི",
+  "note": "All four lines are first quoted at 834; detail is a-b at 847, c-d at 854 (even split, first). Alternative: share 834 with 1-32."
+ },
+ {
+  "blocks": [
+   "1-34"
+  ],
+  "line": 868,
+  "phrase": "གསུམ་པ་གང་ཟག་གང་གིས་",
+  "toc": "2.2.2.2.2.7.3.3.1",
+  "evidence": "དང་པོ་གཉིས་ནི་སངས་རྒྱས་དང་བྱང་ཆུབ",
+  "note": "Line a belongs to 854."
+ },
+ {
+  "blocks": [
+   "1-35"
+  ],
+  "line": 870,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.3.2",
+  "evidence": "ཕྱི་མ་ནི་ཉན་ཐོས་དང་རང་སངས་རྒྱས",
+  "note": "Straddles 868/870/875."
+ },
+ {
+  "blocks": [
+   "1-36"
+  ],
+  "line": 875,
+  "phrase": "བཞི་པ་གནས་འགྱུར་གྱི་ཁྱད་པར་བསྟན་པ་ནི།",
+  "toc": "2.2.2.2.2.7.3.4.1",
+  "evidence": "ཞིང་ཡོངས་སུ་དག་པའི་ཁྱད་པར",
+  "note": "Even split: a-b (field) at 875, c-d at 877."
+ },
+ {
+  "blocks": [
+   "1-37"
+  ],
+  "line": 877,
+  "phrase": "ཐོས་པའི་ཁྱད་པར་ཡང༌།",
+  "toc": "2.2.2.2.2.7.3.4.2",
+  "evidence": "འདོམས་པ་དང༌། དབང་འབྱོར་པ་ཉིད",
+  "note": "Even split: a-b at 877, c-d at 879. The source spells this opener 'thos pa'i' (attainment is meant)."
+ },
+ {
+  "blocks": [
+   "1-38"
+  ],
+  "line": 879,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.5",
+  "evidence": "སྔོན་གྱི་སྨོན་ལམ་གྱི་ཁྱད་པར",
+  "note": "Line d belongs to 900."
+ },
+ {
+  "blocks": [
+   "1-39",
+   "1-40"
+  ],
+  "line": 900,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.6.1",
+  "evidence": "རྣམ་པ་དྲུག་གིས་ཏེ",
+  "note": "1-40 even split (a-b at 900, c-d at 902); placed at first."
+ },
+ {
+  "blocks": [
+   "1-41"
+  ],
+  "line": 902,
+  "phrase": "རྒྱས་པར་བཤད་པ་ལ་དྲུག་སྟེ།",
+  "toc": "2.2.2.2.2.7.3.6.2.1",
+  "evidence": "ཐེག་པ་ཆེན་པོ་སྟོན་པ་དང༌། དེ་ལ་མོས་པ",
+  "note": "Line d belongs to 929."
+ },
+ {
+  "blocks": [
+   "1-42"
+  ],
+  "line": 929,
+  "phrase": "དེ་ལྟར་དམིགས་པ་ལ་བརྟེན་ནས།",
+  "toc": "2.2.2.2.2.7.3.6.2.2",
+  "evidence": "མཚན་མ་སྤང་པ་ལ་འཇུག་པ་ཡང་རྣམ་པ་བཞི",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-43"
+  ],
+  "line": 933,
+  "phrase": "གོ་རིམ་ཡང་དེ་ལྟར་ན",
+  "toc": "2.2.2.2.2.7.3.6.2.2.2",
+  "evidence": "རགས་པ་དང༌། འབྲིང་དང༌། ཕྲ་བ",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-44"
+  ],
+  "line": 937,
+  "phrase": "དེ་ལྟར་མཚན་མ་སེལ་བ་ལ།",
+  "toc": "2.2.2.2.2.7.3.6.2.3",
+  "evidence": "དམིགས་པའི་སྦྱོར་བ་དང༌། མི་དམིགས་པའི",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-45"
+  ],
+  "line": 959,
+  "phrase": "དེ་ལྟར་རྣམ་རིགས་དམིགས་པའི",
+  "toc": "2.2.2.2.2.7.3.6.2.3",
+  "evidence": "གནས་ཡོངས་སུ་གྱུར་པའི་ཐོག་མའོ",
+  "note": "Least sure: a-b (3rd and 4th yoga) are detailed from about 959 to 992, c-d at 999; the start of the 3rd yoga has no sa-bcad. Alternative: share 937 with 1-44."
+ },
+ {
+  "blocks": [
+   "1-46"
+  ],
+  "line": 999,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.6.2.4.1",
+  "evidence": "ཆོས་ཉིད་གནས་པའི་ཕྱིར",
+  "note": "Line d belongs to 1001."
+ },
+ {
+  "blocks": [
+   "1-47"
+  ],
+  "line": 1001,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.6.2.4.2",
+  "evidence": "སྣོད་ཀྱི་འཇིག་རྟེན་མི་སྣང་བའི་ཕྱིར",
+  "note": "Line d belongs to 1003."
+ },
+ {
+  "blocks": [
+   "1-48"
+  ],
+  "line": 1003,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.6.2.4.2",
+  "evidence": "བསྟན་དུ་མེད་པ་དང༌། མི་གནས་པ",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-49"
+  ],
+  "line": 1005,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.6.2.4.3",
+  "evidence": "ནམ་མཁའི་དཀྱིལ་དང་མཉམ་པར་སྣང་བ",
+  "note": "Line a belongs to 1003."
+ },
+ {
+  "blocks": [
+   "1-50"
+  ],
+  "line": 1064,
+  "phrase": "ཕན་ཡོན་ལ་འཇུག་པ་བཞི་བཤད་པ་ནི།",
+  "toc": "2.2.2.2.2.7.3.6.2.5",
+  "evidence": "ཆོས་ཀྱི་སྐུ་རྫོགས་པར་ཐོབ་པ",
+  "note": "Line a belongs to 1005."
+ },
+ {
+  "blocks": [
+   "1-51"
+  ],
+  "line": 1098,
+  "phrase": "གཟིགས་པའི་དོན་ཡང་",
+  "toc": "2.2.2.2.2.7.3.6.2.5",
+  "evidence": "གཟིགས་པའི་དོན་ཡང་ཤེས་བྱ",
+  "note": "Even split: a-b (3rd and 4th benefit) detailed from here, c-d at 1123-1125. Alternative: share 1064."
+ },
+ {
+  "blocks": [
+   "1-52"
+  ],
+  "line": 1123,
+  "phrase": "དེ་ལྟར་ཕན་ཡོན་བཞི་བཤད་ནས།",
+  "toc": "2.2.2.2.2.7.3.6.2.6.1",
+  "evidence": "གཉེན་པོ་ཡོངས་སུ་ཤེས་པ་དང༌",
+  "note": "Quoted and glossed at 1125."
+ },
+ {
+  "blocks": [
+   "1-53",
+   "1-54"
+  ],
+  "line": 1127,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.6.2.6.2",
+  "evidence": "མེད་པར་འཛིན་པ་རྣམ་པ་ལྔའི་གཉེན་པོ",
+  "note": "1-54d belongs to 1129."
+ },
+ {
+  "blocks": [
+   "1-55"
+  ],
+  "line": 1129,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.6.2.6.3",
+  "evidence": "ཡིད་ལ་མ་བྱེད་པ་དང༌",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-56",
+   "1-57"
+  ],
+  "line": 1149,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.6.2.6.4",
+  "evidence": "ཁྱད་པར་རྣམ་པ་ལྔས",
+  "note": "1-57 even split (a-b here, c-d at 1153-1155)."
+ },
+ {
+  "blocks": [
+   "1-58"
+  ],
+  "line": 1157,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.6.2.6.5",
+  "evidence": "ཉོན་མོངས་པའི་སྒྲིབ་པ་ནི",
+  "note": "Least sure: a at 1155, b-c at 1157, d at 1159. The five-activities unit opens (and quotes the verse) at 1153, an alternative."
+ },
+ {
+  "blocks": [
+   "1-59",
+   "1-60"
+  ],
+  "line": 1159,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.6.2.6.5",
+  "evidence": "ཤེས་བྱའི་རྣམ་པ་ཐམས་ཅད་ལ་འཇུག་པར",
+  "note": "1-60d belongs to 1170. Both are quoted earlier at 1153."
+ },
+ {
+  "blocks": [
+   "1-61"
+  ],
+  "line": 1170,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.7.1",
+  "evidence": "རྣམ་པར་མི་རྟོག་པ་ལ་འཇུག་པར་འདོད་པའི",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-62"
+  ],
+  "line": 1172,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.7.2.1",
+  "evidence": "ས་བོན་ཐམས་ཅད་པ་མེད་པ་གཉིས་སྣང་བའི་རྒྱུ",
+  "note": "Line 1172 quotes 1-62 and 1-63a-c together."
+ },
+ {
+  "blocks": [
+   "1-63"
+  ],
+  "line": 1176,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.7.2.1",
+  "evidence": "དེ་ལ་བརྟེན་པའི་རྒྱུད་གཞན་ནི",
+  "note": "a-c quoted at 1172, detailed at 1176; d belongs to 1186."
+ },
+ {
+  "blocks": [
+   "1-64"
+  ],
+  "line": 1186,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.7.2.2",
+  "evidence": "དེ་ཡི་སྣང་བ་ལས་ནི་ཆོས་ཉིད་སྣང་བ",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-65"
+  ],
+  "line": 1200,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.7.2.3.1",
+  "evidence": "དམིགས་པ་ལས་ནི་རྣམ་པར་རིག་པ་ཙམ",
+  "note": "Least sure: straddles three steps (a at 1200, b at 1207, c-d at 1214); treated as even split. Alternatives 1214, or the five-step announcement at 1198."
+ },
+ {
+  "blocks": [
+   "1-66"
+  ],
+  "line": 1221,
+  "phrase": "ཁྱད་པར་མེད་པར་དམིགས་པ་ནི།",
+  "toc": "2.2.2.2.2.7.3.7.2.3.4",
+  "evidence": "གཉིས་པོ་ཁྱད་པར་མེད་པ་ལ་དམིགས",
+  "note": "Even split: a-b here, c-d at 1233."
+ },
+ {
+  "blocks": [
+   "1-67"
+  ],
+  "line": 1233,
+  "phrase": "རྣམ་པར་མི་རྟོག་པའི་ངོ་བོ་བཤད་པ་ནི།",
+  "toc": "2.2.2.2.2.7.3.7.2.3.5",
+  "evidence": "ཡུལ་མེད་ཅིང་དམིགས་པ་མེད་པ",
+  "note": "Line d belongs to 1264."
+ },
+ {
+  "blocks": [
+   "1-68"
+  ],
+  "line": 1264,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.8.1",
+  "evidence": "མོས་པའི་སྤྱོད་པ་ནི",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-69"
+  ],
+  "line": 1290,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.8.2.2",
+  "evidence": "རབ་ཏུ་རྟོགས་པའི་སྦྱོར་བ་ནི་ས་དང་པོར",
+  "note": "Line d belongs to 1292."
+ },
+ {
+  "blocks": [
+   "1-70"
+  ],
+  "line": 1292,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.8.2.3",
+  "evidence": "ཡོངས་སུ་མ་དག་པའི་ས་དྲུག",
+  "note": "Line d belongs to 1326."
+ },
+ {
+  "blocks": [
+   "1-71"
+  ],
+  "line": 1326,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.8.2.4",
+  "evidence": "སངས་རྒྱས་ཀྱི་མཛད་པ་རྒྱུན་མི་འཆད",
+  "note": ""
+ },
+ {
+  "blocks": [
+   "1-72"
+  ],
+  "line": 1443,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.9.1",
+  "evidence": "གནས་ཡོངས་སུ་གྱུར་པ་མེད་པའི་ཉེས་དམིགས་བཞི",
+  "note": "Line d (first fault) is explained at 1445."
+ },
+ {
+  "blocks": [
+   "1-73"
+  ],
+  "line": 1449,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.9.2.3",
+  "evidence": "ཟག་པ་དང་བཅས་པའི་གཞི་མེད་པའི་ཉེས་པ",
+  "note": "Least sure: a at 1447, b-c at 1449-1451, d at 1453. Alternative 1447."
+ },
+ {
+  "blocks": [
+   "1-74"
+  ],
+  "line": 1459,
+  "phrase": null,
+  "toc": "2.2.2.2.2.7.3.10",
+  "evidence": "ཕན་ཡོན་ལ་འཇུག་པ་ནི་གནས་ཡོངས་སུ་གྱུར་པ",
+  "note": "Straddles: a at 1453-1455, b-c at 1459, d at 1483."
+ },
+ {
+  "blocks": [
+   "1-75"
+  ],
+  "line": 1490,
+  "phrase": "གནས་གྱུར་པའི་ངོ་བོ་མི་འགྱུར་བ་ནི།",
+  "toc": "2.3.2",
+  "evidence": "ནམ་མཁའ་དང༌། གསེར་དང༌། ཆུ་ལ་སོགས",
+  "note": "Line a (illusion, dream) is explained at 1483-1490."
+ },
+ {
+  "blocks": [
+   "2-1"
+  ],
+  "line": 1508,
+  "phrase": null,
+  "toc": "2.3.3",
+  "evidence": "མགོན་པོ་འཕགས་པ་བྱམས་པས་གསུངས་པ་རྫོགས",
+  "note": "The commentary reproduces and briefly glosses the root's concluding line (1508-1510)."
+ },
+ {
+  "blocks": [
+   "2-2"
+  ],
+  "line": 1512,
+  "phrase": null,
+  "toc": "2.3.3",
+  "evidence": "(not explained)",
+  "note": "NOT EXPLAINED: root translators' colophon; placed after the root exposition, before the commentator's closing verses and colophon."
+ }
+]
