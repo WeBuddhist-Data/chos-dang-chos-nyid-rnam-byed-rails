@@ -1,0 +1,13 @@
+# source: 1-SOURCES\Commentaries\ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md
+# total_lines: 1433
+# chunk_size: 240
+# overlap: 20
+# total_chunks: 7
+# columns: chunk_id	start_line	end_line  (1-based, inclusive; read with: sed -n 'START,ENDp' <source>)
+000	1	240
+001	221	460
+002	441	680
+003	661	900
+004	881	1120
+005	1101	1340
+006	1321	1433

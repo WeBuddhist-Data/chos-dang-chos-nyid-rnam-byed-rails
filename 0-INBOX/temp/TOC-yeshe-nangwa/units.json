@@ -1,0 +1,530 @@
+[
+ {
+  "first": "1.1",
+  "last": "1.4",
+  "line": 39,
+  "phrase": null,
+  "toc": "3.1",
+  "note": ""
+ },
+ {
+  "first": "2.1",
+  "last": "2.4",
+  "line": 41,
+  "phrase": null,
+  "toc": "3.2.1.1",
+  "note": ""
+ },
+ {
+  "first": "3.1",
+  "last": "3.4",
+  "line": 43,
+  "phrase": null,
+  "toc": "3.2.1.1",
+  "note": ""
+ },
+ {
+  "first": "4.1",
+  "last": "5.3",
+  "line": 45,
+  "phrase": null,
+  "toc": "3.2.1.2.1",
+  "note": ""
+ },
+ {
+  "first": "5.4",
+  "last": "6.3",
+  "line": 47,
+  "phrase": null,
+  "toc": "3.2.1.2.2",
+  "note": ""
+ },
+ {
+  "first": "6.4",
+  "last": "7.3",
+  "line": 47,
+  "phrase": "གསུམ་པ་དོན་ལ་མེད་བཞིན་དུ",
+  "toc": "3.2.1.3",
+  "note": "7.2-7.3 are explained by the example at the start of line 49."
+ },
+ {
+  "first": "7.4",
+  "last": "8.3",
+  "line": 49,
+  "phrase": "ཇི་སྐད་བཤད་པ་དེ་ལྟ་བུ་ཡིན་པ་དེའི་ཕྱིར",
+  "toc": "3.2.1.3",
+  "note": "Explanation continues through line 51."
+ },
+ {
+  "first": "8.4",
+  "last": "9.3",
+  "line": 53,
+  "phrase": null,
+  "toc": "3.2.1.4",
+  "note": ""
+ },
+ {
+  "first": "9.4",
+  "last": "11.2",
+  "line": 55,
+  "phrase": null,
+  "toc": "3.2.2.1.1",
+  "note": "The six-item list is the only explanation of these lines here."
+ },
+ {
+  "first": "11.3",
+  "last": "12.1",
+  "line": 57,
+  "phrase": null,
+  "toc": "3.2.2.1.2.1",
+  "note": ""
+ },
+ {
+  "first": "12.2",
+  "last": "12.4",
+  "line": 59,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.1.1",
+  "note": ""
+ },
+ {
+  "first": "13.1",
+  "last": "13.4",
+  "line": 61,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.1.1",
+  "note": ""
+ },
+ {
+  "first": "14.1",
+  "last": "15.2",
+  "line": 63,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.1.2.1",
+  "note": "Item-by-item elaboration in lines 65-67; line 65 is an alternative start."
+ },
+ {
+  "first": "15.3",
+  "last": "16.3",
+  "line": 69,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.1.2.2",
+  "note": ""
+ },
+ {
+  "first": "16.4",
+  "last": "17.1",
+  "line": 71,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.2.1.1",
+  "note": "17.1 closes the thesis begun by 16.4; line 71 argues it as one syllogism."
+ },
+ {
+  "first": "17.2",
+  "last": "17.4",
+  "line": 73,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.2.1.1",
+  "note": "Elaboration in line 75. Could be read as one argument with 16.4-17.1."
+ },
+ {
+  "first": "18.1",
+  "last": "19.2",
+  "line": 77,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.2.1.2",
+  "note": ""
+ },
+ {
+  "first": "19.3",
+  "last": "20.3",
+  "line": 79,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.2.1.2",
+  "note": "Objections and replies follow in lines 81-88."
+ },
+ {
+  "first": "20.4",
+  "last": "21.1",
+  "line": 90,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.2.2",
+  "note": "Line 92 comments further on the same lines."
+ },
+ {
+  "first": "21.2",
+  "last": "22.3",
+  "line": 94,
+  "phrase": null,
+  "toc": "3.2.2.1.2.2.2.2",
+  "note": "One continuous argument with two objections. 21.4 holds the end of one clause and the start of the next."
+ },
+ {
+  "first": "22.4",
+  "last": "24.1",
+  "line": 96,
+  "phrase": null,
+  "toc": "3.2.2.2.1",
+  "note": ""
+ },
+ {
+  "first": "24.2",
+  "last": "24.2",
+  "line": 98,
+  "phrase": null,
+  "toc": "3.2.2.2.2.1",
+  "note": ""
+ },
+ {
+  "first": "24.3",
+  "last": "24.4",
+  "line": 98,
+  "phrase": "གཉིས་པ་གནས་ནི་བརྗོད་བྱ",
+  "toc": "3.2.2.2.2.2",
+  "note": ""
+ },
+ {
+  "first": "25.1",
+  "last": "25.4",
+  "line": 100,
+  "phrase": null,
+  "toc": "3.2.2.2.2.3",
+  "note": ""
+ },
+ {
+  "first": "26.1",
+  "last": "26.4",
+  "line": 102,
+  "phrase": null,
+  "toc": "3.2.2.2.2.4",
+  "note": ""
+ },
+ {
+  "first": "27.1",
+  "last": "27.4",
+  "line": 104,
+  "phrase": null,
+  "toc": "3.2.2.2.2.5",
+  "note": ""
+ },
+ {
+  "first": "28.1",
+  "last": "29.2",
+  "line": 106,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.1",
+  "note": "The end of 29.2 (rnam pa bcus) is construed with 29.3-29.4 in line 108."
+ },
+ {
+  "first": "29.3",
+  "last": "29.4",
+  "line": 108,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.1",
+  "note": ""
+ },
+ {
+  "first": "30.1",
+  "last": "30.4",
+  "line": 110,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.1",
+  "note": ""
+ },
+ {
+  "first": "31.1",
+  "last": "32.1",
+  "line": 112,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.1",
+  "note": ""
+ },
+ {
+  "first": "32.2",
+  "last": "34.1",
+  "line": 114,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.2",
+  "note": "Elaboration in lines 116-118."
+ },
+ {
+  "first": "34.2",
+  "last": "35.3",
+  "line": 120,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.3",
+  "note": ""
+ },
+ {
+  "first": "35.4",
+  "last": "37.2",
+  "line": 122,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.4",
+  "note": ""
+ },
+ {
+  "first": "37.3",
+  "last": "38.3",
+  "line": 124,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.5",
+  "note": ""
+ },
+ {
+  "first": "38.4",
+  "last": "39.1",
+  "line": 126,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.1.1",
+  "note": "Line 126 also reaches the first word of 39.2."
+ },
+ {
+  "first": "39.2",
+  "last": "40.2",
+  "line": 128,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.1.1",
+  "note": ""
+ },
+ {
+  "first": "40.3",
+  "last": "41.3",
+  "line": 130,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.1",
+  "note": ""
+ },
+ {
+  "first": "41.4",
+  "last": "42.4",
+  "line": 132,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.2",
+  "note": ""
+ },
+ {
+  "first": "43.1",
+  "last": "43.4",
+  "line": 132,
+  "phrase": "མཚན་མ་བཞི་སྤངས་པ་འདིས་ནི",
+  "toc": "3.2.2.2.2.6.2.2.6.2.2",
+  "note": "Direct gloss here; line 134 elaborates the same lines at length (alternative start)."
+ },
+ {
+  "first": "44.1",
+  "last": "45.2",
+  "line": 136,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.3",
+  "note": ""
+ },
+ {
+  "first": "45.3",
+  "last": "45.4",
+  "line": 138,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.4",
+  "note": ""
+ },
+ {
+  "first": "46.1",
+  "last": "46.3",
+  "line": 138,
+  "phrase": "དང་པོ་ཆོས་ཐམས་ཅད་ཀྱི་ཆོས་ཉིད",
+  "toc": "3.2.2.2.2.6.2.2.6.2.4.1",
+  "note": ""
+ },
+ {
+  "first": "46.4",
+  "last": "47.3",
+  "line": 140,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.4.2",
+  "note": ""
+ },
+ {
+  "first": "47.4",
+  "last": "49.1",
+  "line": 142,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.4.2",
+  "note": "Elaboration (digression) in lines 144-146."
+ },
+ {
+  "first": "49.2",
+  "last": "50.1",
+  "line": 148,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.4.3",
+  "note": ""
+ },
+ {
+  "first": "50.2",
+  "last": "51.2",
+  "line": 150,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.5",
+  "note": ""
+ },
+ {
+  "first": "51.3",
+  "last": "52.4",
+  "line": 152,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.6.1",
+  "note": ""
+ },
+ {
+  "first": "53.1",
+  "last": "54.3",
+  "line": 154,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.6.2.1",
+  "note": "54.2-54.3 are explained in line 156, which completes the sentence of line 154."
+ },
+ {
+  "first": "54.4",
+  "last": "54.4",
+  "line": 158,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.6.2.2",
+  "note": "Line 158 is a general statement that also anticipates 55."
+ },
+ {
+  "first": "55.1",
+  "last": "55.4",
+  "line": 160,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.6.2.2",
+  "note": "Detailed explanation of the five in lines 160-164; line 160 reaches only the start of 55.1, so no finer cut."
+ },
+ {
+  "first": "56.1",
+  "last": "57.2",
+  "line": 166,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.6.2.3",
+  "note": ""
+ },
+ {
+  "first": "57.3",
+  "last": "60.3",
+  "line": 168,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.6.2.6.2.4",
+  "note": ""
+ },
+ {
+  "first": "60.4",
+  "last": "63.1",
+  "line": 170,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.7",
+  "note": ""
+ },
+ {
+  "first": "63.2",
+  "last": "64.4",
+  "line": 172,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.7",
+  "note": ""
+ },
+ {
+  "first": "65.1",
+  "last": "67.3",
+  "line": 174,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.7",
+  "note": ""
+ },
+ {
+  "first": "67.4",
+  "last": "68.4",
+  "line": 176,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.8",
+  "note": ""
+ },
+ {
+  "first": "69.1",
+  "last": "69.3",
+  "line": 176,
+  "phrase": "ཆོས་ཉིད་ཀྱི་དོན་དོན་སྤྱི་ཙམ་དུ་མ་ཡིན་པར",
+  "toc": "3.2.2.2.2.6.2.2.8",
+  "note": ""
+ },
+ {
+  "first": "69.4",
+  "last": "70.3",
+  "line": 176,
+  "phrase": "རྟོགས་ཟིན་དེ་ཉིད་ཡང་ཡང་བསྒོམས་པས",
+  "toc": "3.2.2.2.2.6.2.2.8",
+  "note": ""
+ },
+ {
+  "first": "70.4",
+  "last": "71.4",
+  "line": 176,
+  "phrase": "མཐར་ཕྱིན་པའི་ས་ལ་སྦྱོར་བས་ནི",
+  "toc": "3.2.2.2.2.6.2.2.8",
+  "note": ""
+ },
+ {
+  "first": "72.1",
+  "last": "72.4",
+  "line": 178,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.9",
+  "note": "Line 178 first lists all four faults (72.1-74.1); the detail of the first fault runs from later in line 178 through line 180."
+ },
+ {
+  "first": "73.1",
+  "last": "73.1",
+  "line": 182,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.9",
+  "note": "Detailed explanation of the second fault."
+ },
+ {
+  "first": "73.2",
+  "last": "73.3",
+  "line": 182,
+  "phrase": "ཡང་གནས་ཡོངས་སུ་གྱུར་པ་མེད་ན་མྱང་འདས",
+  "toc": "3.2.2.2.2.6.2.2.9",
+  "note": "Third fault, through line 184."
+ },
+ {
+  "first": "73.4",
+  "last": "74.1",
+  "line": 186,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.9",
+  "note": "Fourth fault."
+ },
+ {
+  "first": "74.2",
+  "last": "74.3",
+  "line": 188,
+  "phrase": null,
+  "toc": "3.2.2.2.2.6.2.2.10",
+  "note": ""
+ },
+ {
+  "first": "74.4",
+  "last": "75.1",
+  "line": 190,
+  "phrase": null,
+  "toc": "3.2.3",
+  "note": ""
+ },
+ {
+  "first": "75.2",
+  "last": "75.3",
+  "line": 192,
+  "phrase": null,
+  "toc": "3.2.3",
+  "note": ""
+ }
+]

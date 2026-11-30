@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "76d1dfbe469343ce",
+        "id": "ed8f239f537f5225",
         "type": "tabs",
         "children": [
           {
-            "id": "6372f89c579d678f",
+            "id": "bc41e395c918f551",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།.md",
+                "file": "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-transcluded.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།"
+              "title": "རྣམ་བཤད་རྒྱན།-transcluded"
             }
           }
         ]
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 382.22327041625977
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -197,43 +197,82 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "6372f89c579d678f",
+  "floating": {
+    "id": "aa5324b430cf9406",
+    "type": "floating",
+    "children": [
+      {
+        "id": "afcc73c16af8e4b3",
+        "type": "window",
+        "children": [
+          {
+            "id": "e3e58bb0b4bde67c",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "73e79350f57ceee5",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 27,
+        "y": 0,
+        "width": 1026,
+        "height": 607,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
-    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།.md",
-    "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-review-notes.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-transcluded.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
-    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་རྣམ་བཤད་ལེགས་པར་འདོམས་པ་ལྷའི་རྔ་བོ་ཆེ།.md",
-    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
-    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་བཤད་ལྷའི་རྔ་བོ་ཆེ། གཏུབ་ཟིན།.md",
-    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་འགྲེལ་པ་དབྱིག་གཉེན། གཏུབ་ཟིན།.md",
-    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་བཤད་པའི་རྒྱན། གཏུབ་ཟིན།.md",
-    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་འགྲེལ་བ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད། གཏུབ་ཟིན།.md",
-    "README.md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
-    "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
-    "gemini-scribe/Prompts/example-expert.md",
-    "gemini-scribe/Scheduled-Tasks",
-    "gemini-scribe/Prompts",
-    "gemini-scribe",
-    "CLAUDE.md",
-    "4-SYSTEM/Skills/json-to-commentary/scripts/converters/__pycache__/tipitaka_org_atthakatha.cpython-310.pyc",
-    "4-SYSTEM/Skills/json-to-commentary/scripts/converters/tipitaka_org_atthakatha.py",
-    "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
-    "4-SYSTEM/Skills/verse-context/SKILL.md",
-    "4-SYSTEM/Skills/vault-audit/SKILL.md",
-    "4-SYSTEM/Skills/translation-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/source-property-extractor/SKILL.md",
-    "4-SYSTEM/Skills/structural-outline-ingest/SKILL.md",
-    "4-SYSTEM/Skills/section-summary-combined/SKILL.md",
-    "4-SYSTEM/Skills/section-summary-raw/SKILL.md",
-    "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/reference-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/property-creator/SKILL.md",
-    "4-SYSTEM/Skills/json-to-source-text/SKILL.md",
-    "4-SYSTEM/Skills/local-wiki-article/SKILL.md",
-    "4-SYSTEM/Skills/json-to-commentary/SKILL.md"
+    "0-INBOX/temp/TX-rgyan/placements.json",
+    "0-INBOX/temp/TX-rgyan/build.py",
+    "0-INBOX/temp/TX-rgyan/show.py",
+    "0-INBOX/temp/TX-rgyan/diff.py",
+    "0-INBOX/temp/TX-rgyan",
+    "0-INBOX/temp/toc-tree-rnam-bshad-rgyan.md",
+    "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
+    "0-INBOX/temp/toc-tree-yeshe-nangwa.md",
+    "0-INBOX/temp/toc-tree-qc-rnam-bshad-rgyan.md",
+    "0-INBOX/temp/toc-candidates-rnam-bshad-rgyan.md",
+    "0-INBOX/temp/toc-tree-qc-yeshe-nangwa.md",
+    "0-INBOX/temp/toc-tree-qc-source-yeshe-nangwa.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/རྣམ་བཤད་རྒྱན། TOC Tree.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/finalize.py",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/check_order.py",
+    "0-INBOX/temp/toc-tree-qc-source-rnam-bshad-rgyan.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/w-tree/order.py",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/w-tree/build.py",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/w-tree/outline.txt",
+    "0-INBOX/temp/toc-enumerations-rnam-bshad-rgyan.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_004.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_001.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_005.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_003.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_000.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_002.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/enumerations/chunk_004.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/enumerations/chunk_001.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/enumerations/chunk_000.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/enumerations/chunk_005.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/enumerations/chunk_003.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_006.md",
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/enumerations/chunk_002.md"
   ]
 }
