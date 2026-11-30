@@ -11,10 +11,34 @@
             "id": "bcc3a00a3bf1a097",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "0-INBOX/temp/toc-tree-rnam-bshad-rgyan.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "toc-tree-rnam-bshad-rgyan"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ed8f239f537f5225",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc41e395c918f551",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།"
             }
           }
         ]
@@ -76,7 +100,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 382.22327041625977
+    "width": 382.22327041625977,
+    "collapsed": true
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -178,7 +203,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -232,10 +258,10 @@
       }
     ]
   },
-  "active": "bcc3a00a3bf1a097",
+  "active": "bc41e395c918f551",
   "lastOpenFiles": [
-    "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
     "0-INBOX/temp/toc-tree-rnam-bshad-rgyan.md",
+    "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
     "0-INBOX/temp/toc-tree-yeshe-nangwa.md",
     "0-INBOX/temp/toc-tree-qc-rnam-bshad-rgyan.md",
     "0-INBOX/temp/toc-candidates-rnam-bshad-rgyan.md",
